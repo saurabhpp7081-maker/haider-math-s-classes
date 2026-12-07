@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haider Math's Classes | Official Social Hub · Only Mathematics</title>
+  <meta
+    name="description"
+    content="Haider Math's Classes — One Day Exam Preparation · Only Mathematics. Learn Smart, Practice Daily, Achieve More. Connect on YouTube, Instagram, and Facebook."
+  />
+  <meta name="theme-color" content="#030712" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Haider Math's Classes — Official Social Hub" />
+  <meta
+    property="og:description"
+    content="One Day Exam Preparation · Only Mathematics. Connect on YouTube, Instagram & Facebook."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Outfit & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader with Golden HM Monogram -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="hm-monogram hm-monogram--lg">
+        <span class="hm-ring"></span>
+        <span class="hm-letters">HM</span>
+      </div>
+      <p class="preloader-brand">Haider Math's Classes</p>
+      <div class="preloader-track"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Interactive Ambient & Constellation Backdrop -->
+  <div class="ambient-bg" aria-hidden="true">
+    <canvas id="constellation-canvas"></canvas>
+    <div class="orb orb--gold"></div>
+    <div class="orb orb--blue"></div>
+    <div class="orb orb--purple"></div>
+    <div class="aurora-ribbon"></div>
+    <div class="mesh-grid"></div>
+
+    <!-- Floating Math Symbols -->
+    <div class="math-float-layer">
+      <span class="math-symbol math-symbol--1" data-parallax="0.045">&pi;</span>
+      <span class="math-symbol math-symbol--2" data-parallax="-0.035">&radic;</span>
+      <span class="math-symbol math-symbol--3" data-parallax="0.05">&sum;</span>
+      <span class="math-symbol math-symbol--4" data-parallax="-0.04">x&sup2;</span>
+      <span class="math-symbol math-symbol--5" data-parallax="0.035">&infin;</span>
+      <span class="math-symbol math-symbol--6" data-parallax="-0.03">%</span>
+    </div>
+  </div>
+
+  <!-- Compact Floating Top Header -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="#top" class="brand" aria-label="Haider Math's Classes">
+        <span class="hm-monogram" aria-hidden="true">
+          <span class="hm-ring"></span>
+          <span class="hm-letters">HM</span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Haider Math's Classes</span>
+          <span class="brand-sub">Only Mathematics</span>
+        </span>
+      </a>
+
+      <div class="top-actions">
+        <button type="button" class="pill-btn pill-btn--ghost ripple-btn" id="share-btn" aria-label="Share this profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <path d="M8.59 13.51 15.42 17.49M15.41 6.51 8.59 10.49" />
+          </svg>
+          <span>Share</span>
+        </button>
+
+        <button type="button" class="pill-btn pill-btn--gold ripple-btn" id="open-contact-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg>
+          <span>Enquiry</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Compact Social Hub -->
+  <main id="top" class="hub-stage">
+    <div class="container hub-wrapper">
+      <section class="hub-card glass-panel" id="spotlight-card" aria-label="Haider Math's Classes Profile and Social Links">
+        <div class="cursor-spotlight" aria-hidden="true"></div>
+        <div class="card-glow-border" aria-hidden="true"></div>
+
+        <!-- Left Column: Educator Spotlight -->
+        <div class="profile-pane">
+          <div class="portrait-showcase">
+            <div class="portrait-orbit" data-tilt>
+              <div class="portrait-halo" aria-hidden="true"></div>
+              <div class="orbit-dash-ring" aria-hidden="true"></div>
+              <div class="portrait-ring" aria-hidden="true"></div>
+
+              <div class="portrait-medallion">
+                <img
+                  src="assets/teacher.jpg"
+                  alt="Haider Math's Classes — Mathematics Educator"
+                  class="teacher-photo"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div class="photo-fallback" hidden>
+                  <span class="hm-letters">HM</span>
+                </div>
+                <div class="portrait-gloss" aria-hidden="true"></div>
+              </div>
+
+              <span class="orbit-tag orbit-tag--left" aria-hidden="true">&pi;</span>
+              <span class="orbit-tag orbit-tag--right" aria-hidden="true">&sum;</span>
+            </div>
+
+            <div class="nameplate reveal-stagger" style="--d: 0.06s">
+              <span class="nameplate-dot" aria-hidden="true"></span>
+              <span>Haider Math's Classes</span>
+            </div>
+          </div>
+
+          <div class="profile-copy">
+            <div class="eyebrow-badge reveal-stagger" style="--d: 0.12s">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>One Day Exam Preparation &middot; Only Mathematics</span>
+            </div>
+
+            <h1 class="main-heading reveal-stagger" style="--d: 0.18s">
+              MASTER MATHEMATICS.<br />
+              <span class="text-gradient-gold">MASTER YOUR EXAM.</span>
+            </h1>
+
+            <p class="sub-copy reveal-stagger" style="--d: 0.24s">
+              Build strong mathematical concepts, sharpen problem-solving skills, and prepare with focused daily practice.
+            </p>
+
+            <p class="motto-line reveal-stagger" style="--d: 0.30s">
+              Learn Smart &middot; Practice Daily &middot; Achieve More
+            </p>
+
+            <div class="focus-chips reveal-stagger" style="--d: 0.36s">
+              <span class="focus-chip">Concept Clarity</span>
+              <span class="focus-chip">Regular Practice</span>
+              <span class="focus-chip">Exam-Focused</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vertical Specular Divider on Desktop -->
+        <div class="pane-divider" aria-hidden="true"></div>
+
+        <!-- Right Column: Interactive Social Media Hub -->
+        <div class="social-pane">
+          <div class="social-pane-header reveal-stagger" style="--d: 0.14s">
+            <div class="pane-kicker-row">
+              <span class="pane-kicker">Official Social Hub</span>
+              <span class="verified-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                </svg>
+                <span>Official Links</span>
+              </span>
+            </div>
+            <h2 class="pane-title">Follow Haider Math's Classes</h2>
+          </div>
+
+          <div class="social-stack">
+            <!-- YouTube Card -->
+            <a
+              href="https://youtube.com/@haidermathsclasses"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-tile social-tile--youtube ripple-btn reveal-stagger"
+              style="--d: 0.22s"
+              data-tilt
+            >
+              <span class="tile-shine" aria-hidden="true"></span>
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </span>
+              <span class="tile-body">
+                <span class="tile-title">YouTube Channel</span>
+                <span class="tile-sub">Haider Math's Classes &middot; @haidermathsclasses</span>
+              </span>
+              <span class="tile-cta" aria-hidden="true">
+                <span>Watch</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </a>
+
+            <!-- Instagram Card -->
+            <a
+              href="https://www.instagram.com/haidermaths/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-tile social-tile--instagram ripple-btn reveal-stagger"
+              style="--d: 0.30s"
+              data-tilt
+            >
+              <span class="tile-shine" aria-hidden="true"></span>
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+              </span>
+              <span class="tile-body">
+                <span class="tile-title">Instagram Profile</span>
+                <span class="tile-sub">Haider Math's Classes &middot; @haidermaths</span>
+              </span>
+              <span class="tile-cta" aria-hidden="true">
+                <span>Follow</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </a>
+
+            <!-- Facebook Card -->
+            <a
+              href="https://www.facebook.com/share/1D9XC1kNCs/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-tile social-tile--facebook ripple-btn reveal-stagger"
+              style="--d: 0.38s"
+              data-tilt
+              aria-label="Facebook Page"
+            >
+              <span class="tile-shine" aria-hidden="true"></span>
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+                </svg>
+              </span>
+              <span class="tile-body">
+                <span class="tile-title">Facebook Page</span>
+                <span class="tile-sub">Haider Math's Classes &middot; Official Page</span>
+              </span>
+              <span class="tile-cta" aria-hidden="true">
+                <span>Visit</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="pane-footer-actions reveal-stagger" style="--d: 0.45s">
+            <button type="button" class="action-link action-link--secondary ripple-btn" id="copy-link-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span>Copy Hub Link</span>
+            </button>
+
+            <button type="button" class="action-link ripple-btn" id="open-contact-inline">
+              <span>Send Enquiry</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="compact-footer">
+    <div class="container footer-row">
+      <div class="footer-brand-mini">
+        <span class="hm-monogram hm-monogram--xs" aria-hidden="true">
+          <span class="hm-ring"></span>
+          <span class="hm-letters">HM</span>
+        </span>
+        <span>Haider Math's Classes &middot; Learn Smart &middot; Practice Daily &middot; Achieve More</span>
+      </div>
+      <p class="footer-copy">&copy; <span id="current-year"></span> Haider Math's Classes</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Contact Modal -->
+  <div
+    id="contact-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card glass-panel">
+      <div class="modal-head">
+        <div>
+          <span class="pane-kicker">Enquiry</span>
+          <h2 id="modal-title" class="modal-title">Message Haider Math's Classes</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-contact-btn" aria-label="Close contact form">
+          &times;
+        </button>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required />
+            <span class="field-error" id="name-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" required />
+            <span class="field-error" id="phone-error" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          <span class="field-error" id="email-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Ask about mathematics classes..." required></textarea>
+          <span class="field-error" id="message-error" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="submit-btn ripple-btn" id="submit-btn">
+          <span>Send Message</span>
+        </button>
+
+        <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
