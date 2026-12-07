@@ -255,10 +255,20 @@
       "rgba(196, 181, 253, "
     ];
 
-    const setup = () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-      const count = Math.min(54, Math.max(22, Math.floor((width * height) / 28000)));
+    const setup = (forceReseed = true) => {
+      const nextWidth = window.innerWidth;
+      const nextHeight = window.innerHeight;
+      const widthChanged = nextWidth !== width;
+
+      width = canvas.width = nextWidth;
+      height = canvas.height = nextHeight;
+
+      if (!forceReseed && !widthChanged && nodes.length > 0) {
+        return;
+      }
+
+      const maxNodes = width < 640 ? 28 : 54;
+      const count = Math.min(maxNodes, Math.max(18, Math.floor((width * height) / 28000)));
       nodes = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
@@ -325,10 +335,10 @@
       rafId = requestAnimationFrame(tick);
     };
 
-    setup();
+    setup(true);
     tick();
 
-    window.addEventListener("resize", setup, { passive: true });
+    window.addEventListener("resize", () => setup(false), { passive: true });
     window.addEventListener(
       "mousemove",
       (e) => {
@@ -370,12 +380,14 @@
     const openModal = (trigger) => {
       lastTrigger = trigger || null;
       modal.hidden = false;
+      document.body.style.overflow = "hidden";
       const firstInput = document.getElementById("name");
       if (firstInput) firstInput.focus();
     };
 
     const closeModal = () => {
       modal.hidden = true;
+      document.body.style.overflow = "";
       if (lastTrigger && typeof lastTrigger.focus === "function") {
         lastTrigger.focus();
       }
